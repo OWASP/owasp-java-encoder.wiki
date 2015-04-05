@@ -27,10 +27,6 @@ If you want to try it out or see it in action, head over to "Can You XSS This? (
 
 The OWASP Java Encoder is free to use under the [http://opensource.org/licenses/BSD-3-Clause New BSD License].
 
-= Code Repo =
-
-[https://code.google.com/p/owasp-java-encoder/ Java Encoder at Google Code]
-
 = Mailing List =
 
 [https://lists.owasp.org/mailman/listinfo/owasp-java-encoder-project Java Encoder Mailing List]
