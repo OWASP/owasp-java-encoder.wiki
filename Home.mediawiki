@@ -64,7 +64,7 @@ The general API pattern is to utilize the Java Encoder Project in your user inte
 
  <textarea name="text"><%= <b>Encode.forHtmlContent(UNTRUSTED)</b> %></textarea>
 
-= HTML Attribute context =
+== HTML Attribute context ==
 
  <input type="text" name="address" value="<%= <b>Encode.forHtmlAttribute(UNTRUSTED)</b> %>" />
 
