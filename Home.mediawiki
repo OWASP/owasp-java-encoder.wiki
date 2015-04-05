@@ -197,7 +197,7 @@ When...
 
 ...is the input, "a.innerHTML" returns the same XSS vector as it does without the encoding.
 
-= Recommend Solution =
+== Recommend Solution ==
 
 Our recommended workaround is to update any JavaScript based innerHTML read to replace the accent grave with a numeric entity encoded form: "&#96;".  As an example, the following change to the XSS vulnerable code above fixes the issue:
 
