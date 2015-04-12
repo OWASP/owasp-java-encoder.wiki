@@ -42,8 +42,8 @@ Lead Author:  Jeff Ichnowski [mailto:jeff.ichnowski@gmail.com @]<br/>
 * [https://search.maven.org/remotecontent?filepath=org/owasp/encoder/encoder-jsp/1.2/encoder-jsp-1.2.jar encoder-jsp-1.2.jar]
 
 = News and Events =
-* [Apr 2015] Moved to GitHub
-* [Feb 2015] Removed ThreadLocal use from trunk
-* [20 Mar 2014] Doc additions
-* [5 Feb 2014] New Wiki
-* [4 Feb 2014] 1.1.1 Released
+* (Apr 2015) Moved to GitHub
+* (Feb 2015) Removed ThreadLocal use from trunk
+* (20 Mar 2014) Doc additions
+* (5 Feb 2014) New Wiki
+* (4 Feb 2014) 1.1.1 Released
