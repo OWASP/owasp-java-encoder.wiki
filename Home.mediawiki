@@ -38,10 +38,11 @@ Lead Author:  Jeff Ichnowski [mailto:jeff.ichnowski@gmail.com @]<br/>
 = Quick Download =
 
 * [https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.owasp.encoder%22 All Maven Central Java Encoder Downloads]
-* [https://search.maven.org/remotecontent?filepath=org/owasp/encoder/encoder/1.2/encoder-1.2.jar encoder-1.2.jar]
-* [https://search.maven.org/remotecontent?filepath=org/owasp/encoder/encoder-jsp/1.2/encoder-jsp-1.2.jar encoder-jsp-1.2.jar]
+* [https://search.maven.org/remotecontent?filepath=org/owasp/encoder/encoder/1.2.1/encoder-1.2.1.jar encoder-1.2.1.jar]
+* [https://search.maven.org/remotecontent?filepath=org/owasp/encoder/encoder-jsp/1.2.1/encoder-jsp-1.2.1.jar encoder-jsp-1.2.1.jar]
 
 = News and Events =
+* (Feb 2017) 1.2.1 Released
 * (Apr 2015) 1.2 Released
 * (Apr 2015) Moved to GitHub
 * (Feb 2015) Removed ThreadLocal use from trunk
