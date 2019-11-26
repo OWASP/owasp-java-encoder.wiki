@@ -4,43 +4,43 @@ The general API pattern is to utilize the Java Encoder Project in your user inte
 
 == Basic HTML Context ==
 
- <body><%= <b>Encode.forHtml(UNTRUSTED)</b> %></body>
+ <body><%= Encode.forHtml(UNTRUSTED) %></body>
 
 == HTML Content Context ==
 
- <textarea name="text"><%= <b>Encode.forHtmlContent(UNTRUSTED)</b> %></textarea>
+ <textarea name="text"><%= Encode.forHtmlContent(UNTRUSTED) %></textarea>
 
 == HTML Attribute context ==
 
- <input type="text" name="address" value="<%= <b>Encode.forHtmlAttribute(UNTRUSTED)</b> %>" />
+ <input type="text" name="address" value="<%= Encode.forHtmlAttribute(UNTRUSTED) %>" />
 
 Generally <b>Encode.forHtml(UNTRUSTED)</b> is also safe but slightly less efficient for the above two contexts (for textarea content and input value text) since it encodes more characters than necessary but might be easier for developers to use.
 
 == CSS contexts ==
 
- <div style="width:<= <b>Encode.forCssString(UNTRUSTED)</b> %>">
- <div style="background:<= <b>Encode.forCssUrl(UNTRUSTED)</b> %>">
+ <div style="width:<= Encode.forCssString(UNTRUSTED) %>">
+ <div style="background:<= Encode.forCssUrl(UNTRUSTED) %>">
 
 == Javascript Block context ==
 
   <script type="text/javascript">
-  var msg = "<%= <b>Encode.forJavaScriptBlock(UNTRUSTED)</b> %>";
+  var msg = "<%= Encode.forJavaScriptBlock(UNTRUSTED) %>";
   alert(msg);
   </script>
 
 == Javascript Variable context ==
 
   <button 
-  onclick="alert('<%= <b>Encode.forJavaScriptAttribute(UNTRUSTED)</b> %>');">
+  onclick="alert('<%= Encode.forJavaScriptAttribute(UNTRUSTED) %>');">
   click me</button>
 
 JavaScript Content Notes: <b>Encode.forJavaScript(UNTRUSTED)</b> is safe for the above two contexts, but encodes more characters and is less efficient.
 
 == Encode URL parameter values ==
- <a href="/search?value=<%= <b>Encode.forUriComponent(UNTRUSTED)</b> %>&order=1#top">
+ <a href="/search?value=<%= Encode.forUriComponent(UNTRUSTED) %>&order=1#top">
 
 == Encode REST URL parameters ==
- <a href="/page/<%= <b>Encode.forUriComponent(UNTRUSTED)</b> %>">
+ <a href="/page/<%= Encode.forUriComponent(UNTRUSTED) %>">
 
 == Handling an Full Untrusted URL ==
 
@@ -50,8 +50,8 @@ When handling a full url with the OWASP Java encoder, first verify the URL is a 
 
 Then encode the URL as an HTML attribute when outputting to the page. Note the linkable text needs to be encoded in a different context.
 
-  <a href="<%= <b>Encode.forHtmlAttribute(untrustedUrl)</b> %>">
-  <%= <b>Encode.forHtmlContent(untrustedLinkName)</b> %>
+  <a href="<%= Encode.forHtmlAttribute(untrustedUrl) %>">
+  <%= Encode.forHtmlContent(untrustedLinkName) %>
   </a>
 
 == To use in a JSP with EL ==
@@ -62,10 +62,10 @@ Then encode the URL as an HTML attribute when outputting to the page. Note the l
  <%@taglib prefix="e" uri="<nowiki>https://www.owasp.org/index.php/OWASP_Java_Encoder_Project</nowiki>" %>
  <html>
     <head>
-        <title><b><e:forHtml value="${param.title}" /></b></title>
+        <title><e:forHtml value="${param.title}" /></title>
     </head>
     <body>
-        &lt;h1&gt;<b>${e:forHtml(param.data)}</b>&lt;/h1&gt;
+        <h1>${e:forHtml(param.data)}</h1>
     </body>
  </html>
 
